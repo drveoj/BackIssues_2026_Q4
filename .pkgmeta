@@ -1,0 +1,17 @@
+package-as: BackIssues_2026_Q4
+
+manual-changelog:
+    filename: CHANGELOG.md
+    markup-type: markdown
+
+ignore:
+    - docs
+    - .github
+    - .claude
+    - release.toml
+    # Developer notes, not for someone looking in their AddOns folder.
+    - README.md
+    - .gitattributes
+    - .gitignore
+
+enable-nolib-creation: no

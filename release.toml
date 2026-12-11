@@ -1,0 +1,27 @@
+# Release settings for addon-release (drveoj/addon-release).
+# `addon-release sync` writes .github/workflows/release.yml from this.
+
+name = "Back Issues: Winter Veil"
+toc = "BackIssues_2026_Q4.toc"
+markdown = "CHANGELOG.md"
+
+[github]
+repo = "drveoj/BackIssues_2026_Q4"
+account = "drveoj"
+branch = "main"
+
+[workflow]
+file = "release.yml"
+# -n: no "-forever" on the zip or the sites' label; Forever is all there is.
+packager_args = "-l -n {package-name}-{project-version}:{project-version}"
+# The pages are in git-lfs, committed as the press built them.
+lfs = true
+
+# Public text: Joe approves the wording. The bug channel is Lattice's.
+[discord]
+heading = "**{name} {version} - {date} is out**"
+footer = [
+    "CurseForge, Wago and WoWInterface can take a while to approve and publish a new version. If you can't wait, grab it from GitHub: <https://github.com/drveoj/BackIssues_2026_Q4/releases/tag/v{version}>",
+    "",
+    "Found a bug? Post it in <#1539206693756604466>, with what you were doing when it happened.",
+]
