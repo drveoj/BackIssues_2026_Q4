@@ -4,9 +4,10 @@
 ## Author: DrVeoj
 ## Version: 0.0.0
 ## X-Category: Interface Enhancements
+## IconTexture: Interface\AddOns\BackIssues_2026_Q4\Media\icon-small
 # The sites' projects: the packager uploads to each one named here. Fill in
 # each id and take the leading "# " off when the project exists.
-# ## X-Curse-Project-ID: 0
+## X-Curse-Project-ID: 1896513
 # ## X-Wago-ID: x
 # ## X-WoWI-ID: 0
 
