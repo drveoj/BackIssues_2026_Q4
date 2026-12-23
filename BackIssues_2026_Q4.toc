@@ -2,7 +2,7 @@
 ## Title: Back Issues: Winter Veil
 ## Notes: Magazines for Back Issues' waiting room: Winter Veil.
 ## Author: DrVeoj
-## Version: 1.0.0
+## Version: 1.0.1
 ## X-Category: Interface Enhancements
 ## IconTexture: Interface\AddOns\BackIssues_2026_Q4\Media\icon-small
 # The sites' projects: the packager uploads to each one named here.
