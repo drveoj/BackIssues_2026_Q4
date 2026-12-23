@@ -5,11 +5,10 @@
 ## Version: 1.0.0
 ## X-Category: Interface Enhancements
 ## IconTexture: Interface\AddOns\BackIssues_2026_Q4\Media\icon-small
-# The sites' projects: the packager uploads to each one named here. Fill in
-# each id and take the leading "# " off when the project exists.
+# The sites' projects: the packager uploads to each one named here.
 ## X-Curse-Project-ID: 1896513
-# ## X-Wago-ID: x
-# ## X-WoWI-ID: 0
+## X-Wago-ID: x61jzpK1
+## X-WoWI-ID: 27422
 
 # Pages with nothing to read them. Disabling Back Issues disables this too.
 ## Dependencies: BackIssues

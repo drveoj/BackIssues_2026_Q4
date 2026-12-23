@@ -25,3 +25,22 @@ footer = [
     "",
     "Found a bug? Post it in <#1539206693756604466>, with what you were doing when it happened.",
 ]
+
+# The launch: release copy, not a changelog. Posts for 1.0.1 only, the first
+# version to reach the sites.
+[discord.once]
+version = "1.0.1"
+text = """
+# Back Issues: Winter Veil is out! :newspaper:
+*The surgery has had a delivery.*
+
+Six new magazines for the waiting room on **WoW: Forever**:
+- **Highborne**: the season's blessings, and Chapter One of our serial, *Till Death Us Did Part*
+- **Well Met!**: the Winter Veil Special, at home with the stars, and a crossword you can fill in
+- **The Explorers' League Monthly**: the surgery's subscription, a few months out of date
+- **Angling Away**: the trade paper for anglers, now ice fishing
+- **The Orgrimmar Ogler**: the summit, the broodmother, and whose they are
+- **Rez Me Up!**: more true stories from the other side of a spirit healer
+
+You'll need **Back Issues** 1.2.0 or later. Install this beside it and the new issues go on top of the rack.
+"""
